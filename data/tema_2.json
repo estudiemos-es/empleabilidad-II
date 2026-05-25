@@ -1,0 +1,335 @@
+{
+    "title": "EMPLEABILIDAD II - TEMA 2: TÉCNICAS DE SELECCIÓN DE PERSONAL",
+    "items": [
+        {
+            "question": "¿Cuál es el enfoque principal de la gestión del talento en el ámbito de Recursos Humanos?",
+            "options": [
+                "Reducir costes operativos despidiendo personal.",
+                "Atraer, retener y potenciar empleados con habilidades excepcionales.",
+                "Externalizar todos los procesos de selección a consultorías.",
+                "Automatizar por completo las fases de la entrevista."
+            ],
+            "correctAnswer": 1,
+            "explanation": "La gestión del talento es un enfoque integral que pretende atraer, retener y potenciar a aquellos empleados que poseen habilidades excepcionales con el fin de contribuir al éxito y la eficacia de la empresa."
+        },
+        {
+            "question": "¿Qué busca garantizar la gestión del talento en una entidad?",
+            "options": [
+                "Garantizar que no existan despidos improcedentes.",
+                "Tener presupuestos equilibrados anualmente.",
+                "Tener el personal adecuado, desempeñando los roles correctos del organigrama.",
+                "Cumplir con la cuota de trabajadores contratados."
+            ],
+            "correctAnswer": 2,
+            "explanation": "La gestión del talento busca garantizar que la entidad tenga el personal adecuado, desempeñando los roles correctos del organigrama, promoviendo así el crecimiento y la innovación continua."
+        },
+        {
+            "question": "¿Cuáles son los dos objetivos fundamentales del proceso de selección de personal?",
+            "options": [
+                "Localizar a la persona más idónea y satisfacer las necesidades tanto de la empresa como del individuo.",
+                "Encontrar al profesional más caro y publicitar la empresa.",
+                "Generar bases de datos y justificar subvenciones públicas.",
+                "Reducir candidatos rápidamente y automatizar el correo."
+            ],
+            "correctAnswer": 0,
+            "explanation": "El proceso tiene dos objetivos fundamentales: localizar a la persona más idónea para la posición laboral y satisfacer las necesidades tanto de la empresa como del individuo que ocupará dicha posición."
+        },
+        {
+            "question": "¿Cuál es la meta final del proceso de selección de personal?",
+            "options": [
+                "Escoger al candidato que cumpla de manera más integral con los requisitos específicos del puesto (el más adecuado).",
+                "Seleccionar al profesional más destacado y brillante en el mercado global.",
+                "Contratar siempre a la fuente interna previamente seleccionada.",
+                "Completar la criba curricular en el menor tiempo posible."
+            ],
+            "correctAnswer": 0,
+            "explanation": "La meta final no consiste en seleccionar al profesional más destacado en el mercado, sino en escoger a aquel que cumpla de manera más integral con los requisitos específicos del puesto, es decir, el más adecuado."
+        },
+        {
+            "question": "¿A qué se refiere el término 'personas candidatas al puesto' en los procesos de selección?",
+            "options": [
+                "A los directivos que toman la decisión final.",
+                "A las personas que postulan al empleo que la entidad oferta.",
+                "A los empleados de las agencias de colocación.",
+                "A los trabajadores de Recursos Humanos que evalúan los currículums."
+            ],
+            "correctAnswer": 1,
+            "explanation": "Las personas candidatas al puesto son aquellas que se postulan al empleo que la entidad oferta."
+        },
+        {
+            "question": "¿Quiénes pueden ser los 'encargados de la selección' en una empresa?",
+            "options": [
+                "Únicamente instituciones educativas y universidades.",
+                "Solo las redes sociales como LinkedIn.",
+                "Solo empresas de trabajo temporal o consultorías externas.",
+                "Departamentos de RRHH propios, consultorías externas, ETTs o incluso los directores en empresas familiares."
+            ],
+            "correctAnswer": 3,
+            "explanation": "Pueden ser parte del Departamento de RRHH de la propia empresa, de una empresa externa (consultoría, ETT) o los propios directores en empresas pequeñas/familiares."
+        },
+        {
+            "question": "¿En qué se basa el 'modelo basado en competencias' para la selección de personal?",
+            "options": [
+                "En la gamificación exclusiva durante la entrevista.",
+                "En la derivación del proceso a portales de empleo.",
+                "En la identificación y evaluación de aquellas competencias que la empresa determina como específicas y necesarias para un puesto.",
+                "En evaluar únicamente las calificaciones universitarias obtenidas."
+            ],
+            "correctAnswer": 2,
+            "explanation": "El modelo basado en competencias se basa en la identificación y evaluación de aquellas competencias que la empresa determina como específicas y necesarias para un puesto concreto."
+        },
+        {
+            "question": "¿Qué tipos de elementos incluye el modelo basado en competencias?",
+            "options": [
+                "Únicamente test de inteligencia lógicos.",
+                "Habilidades técnicas, habilidades blandas y atributos de personalidad.",
+                "Solo experiencia académica previa.",
+                "Solamente la formación técnica adquirida."
+            ],
+            "correctAnswer": 1,
+            "explanation": "Las competencias pueden incluir habilidades de carácter técnico, habilidades blandas y atributos de personalidad."
+        },
+        {
+            "question": "¿En cuántas fases se estructura el proceso de selección de personal según el temario?",
+            "options": [
+                "Tres fases.",
+                "Siete fases.",
+                "Dos fases.",
+                "Cinco fases."
+            ],
+            "correctAnswer": 3,
+            "explanation": "El proceso de selección se estructura en cinco fases: Análisis de necesidades, Elaboración de la oferta, Reclutamiento, Selección e Incorporación a la entidad."
+        },
+        {
+            "question": "¿Cuál es la 'Fase I' del proceso de selección de personal?",
+            "options": [
+                "Reclutamiento y selección en portales.",
+                "Análisis de necesidades de empleo.",
+                "Elaboración del contrato de prácticas.",
+                "Criba curricular y entrevistas directas."
+            ],
+            "correctAnswer": 1,
+            "explanation": "La Fase I es el Análisis de necesidades de empleo, que consiste en realizar un análisis y valoración del estado laboral de la empresa."
+        },
+        {
+            "question": "¿En qué consiste, principalmente, la fase de 'Análisis de necesidades de empleo'?",
+            "options": [
+                "En llamar a los candidatos anteriores para ver si siguen disponibles.",
+                "En realizar un análisis y valoración del estado laboral de la empresa, observando los puestos del organigrama y sus características.",
+                "En evaluar mediante software la personalidad del candidato ideal.",
+                "En publicar de forma masiva en periódicos y redes la oferta laboral."
+            ],
+            "correctAnswer": 1,
+            "explanation": "Consiste principalmente en realizar un análisis y valoración del estado laboral de la empresa, procesando información relativa a los puestos de trabajo del organigrama."
+        },
+        {
+            "question": "¿Qué es un organigrama empresarial?",
+            "options": [
+                "Una lista detallada del inventario de productos de la empresa.",
+                "Representación gráfica de la estructura interna de una organización, mostrando relaciones jerárquicas y responsabilidades.",
+                "El contrato que especifica las funciones de los directivos.",
+                "Un diagrama circular de ingresos y gastos de la entidad."
+            ],
+            "correctAnswer": 1,
+            "explanation": "Un organigrama empresarial es una representación gráfica de la estructura interna de una organización, donde se muestran las relaciones jerárquicas y funciones."
+        },
+        {
+            "question": "¿Cuál es la 'Fase II' del proceso de selección?",
+            "options": [
+                "Análisis de necesidades de empleo.",
+                "Criba curricular de candidatos.",
+                "Incorporación a la entidad.",
+                "Elaboración de la oferta de empleo."
+            ],
+            "correctAnswer": 3,
+            "explanation": "Tras analizar las necesidades laborales, la Fase II es la Elaboración de la oferta de empleo para cubrir el puesto en cuestión."
+        },
+        {
+            "question": "¿Qué información sobre la empresa es importante ofrecer en una oferta de empleo?",
+            "options": [
+                "Su código postal y NIF exclusivamente.",
+                "Las contraseñas de acceso y software utilizado.",
+                "El ámbito al que se dedica, resumen de su historia, misión, visión, valores y el clima laboral.",
+                "El volumen exacto de facturación de la década anterior."
+            ],
+            "correctAnswer": 2,
+            "explanation": "Es importante ofrecer datos relevantes sobre la entidad como el ámbito al que se dedica, su historia, misión, visión y valores, y el clima laboral."
+        },
+        {
+            "question": "En el perfil de la persona candidata, ¿qué son los 'requisitos imprescindibles'?",
+            "options": [
+                "Factores añadidos que inclinan la balanza entre perfiles similares.",
+                "Únicamente los años de experiencia trabajando en la misma empresa.",
+                "Competencias que se enseñan en el periodo de prueba tras la contratación.",
+                "Aquellos requisitos que suponen un elemento de exclusión del proceso si el postulante no los posee."
+            ],
+            "correctAnswer": 3,
+            "explanation": "Los requisitos imprescindibles son aquellos que suponen un elemento de exclusión del proceso de selección si la persona que se postula no lo posee."
+        },
+        {
+            "question": "En el perfil de la persona candidata, ¿qué son los 'requisitos deseados'?",
+            "options": [
+                "Un factor añadido que, en caso de encontrar perfiles similares, termina inclinando la balanza.",
+                "Exigencias que marca la ley de manera obligatoria.",
+                "Motivos inmediatos de despido si no se cumplen en el currículum.",
+                "La base fundamental por la que te convocan obligatoriamente a entrevista."
+            ],
+            "correctAnswer": 0,
+            "explanation": "Los requisitos deseados son un factor añadido que, en caso de encontrar perfiles similares, terminan inclinando la balanza."
+        },
+        {
+            "question": "¿Qué elementos se incluyen habitualmente dentro del apartado 'condiciones laborales' en una oferta?",
+            "options": [
+                "Salario, horario, tipo de contrato y otros beneficios sociales.",
+                "El historial académico esperado y título de grado medio.",
+                "Vocación de servicio y resistencia a la frustración.",
+                "La misión y visión particular de la entidad."
+            ],
+            "correctAnswer": 0,
+            "explanation": "Entre los datos más relevantes que se reflejan como condiciones laborales están el salario, el horario, el tipo de contrato y otros beneficios."
+        },
+        {
+            "question": "¿Por qué es de vital importancia la 'forma de contacto' en la oferta de empleo?",
+            "options": [
+                "Para poder vender los datos a una empresa de telemarketing.",
+                "Porque permite que la empresa mande notificaciones automatizadas legales.",
+                "Porque expresa claramente el medio para enviar candidaturas, el destinatario y la fecha límite.",
+                "Para calcular si el trabajador vive lejos del centro laboral."
+            ],
+            "correctAnswer": 2,
+            "explanation": "Se debe expresar de forma clara el medio a través del cual la empresa quiere recibir las candidaturas, a quién dirigir el mensaje, así como la fecha límite."
+        },
+        {
+            "question": "¿A qué corresponde la 'Fase III' del proceso de selección?",
+            "options": [
+                "Entrevista personal.",
+                "Incorporación a la entidad.",
+                "Reclutamiento.",
+                "Fase de necesidades."
+            ],
+            "correctAnswer": 2,
+            "explanation": "La Fase III es la de Reclutamiento, donde se investigan y evalúan las potenciales fuentes para adquirir recursos humanos."
+        },
+        {
+            "question": "¿Qué fuentes es recomendable utilizar inicialmente durante la investigación o reclutamiento de candidatos?",
+            "options": [
+                "Fuentes internas (dentro de la propia empresa).",
+                "Institutos superiores únicamente.",
+                "Perfiles anónimos en redes sociales.",
+                "Fuentes externas e internacionales directas."
+            ],
+            "correctAnswer": 0,
+            "explanation": "Es recomendable acudir, inicialmente, a la fuente interna, ya que genera efectos positivos en la empresa y sus empleados."
+        },
+        {
+            "question": "En caso de usar fuentes externas, ¿qué medios de difusión son contemplados habitualmente?",
+            "options": [
+                "Buzoneo exclusivo y teléfono fijo.",
+                "Anuncios verbales en reuniones de vecinos.",
+                "Medios de comunicación (prensa, radio), redes sociales (LinkedIn) y portales de empleo.",
+                "El propio tablón de anuncios de la oficina interna."
+            ],
+            "correctAnswer": 2,
+            "explanation": "En las fuentes externas, se suelen contemplar medios de comunicación (prensa, radio...), redes sociales y portales de empleo."
+        },
+        {
+            "question": "¿Cuál es la 'Fase IV' del proceso de selección?",
+            "options": [
+                "Acompañamiento a la empresa (Mentoría).",
+                "Criba curricular preliminar.",
+                "Elaboración de la oferta de trabajo.",
+                "Fase de Selección (donde se toman decisiones sobre qué candidato cubrirá el puesto)."
+            ],
+            "correctAnswer": 3,
+            "explanation": "La Fase IV es la de Selección, centrada en la recopilación de información de la persona candidata y la decisión final sobre quién cubrirá el puesto."
+        },
+        {
+            "question": "¿Qué nombre recibe el paso que permite a los reclutadores analizar, filtrar y reducir el número inicial de currículums?",
+            "options": [
+                "Reclutamiento dirigido.",
+                "Criba curricular.",
+                "Formación en prácticas.",
+                "Entrevista de ajuste."
+            ],
+            "correctAnswer": 1,
+            "explanation": "Esto es lo que se conoce como criba curricular, la cual permite a los reclutadores reducir el número de candidatos a considerar."
+        },
+        {
+            "question": "¿Qué objetivo principal tiene la entrevista de empleo?",
+            "options": [
+                "Saber cuánto salario desea cobrar exclusivamente.",
+                "Evaluar la idoneidad del candidato para el puesto y ofrecerle información relevante sobre la empresa.",
+                "Pasar pruebas psicotécnicas estandarizadas por ordenador.",
+                "Determinar la validez de su permiso de conducción y antecedentes penales."
+            ],
+            "correctAnswer": 1,
+            "explanation": "Este encuentro tiene como objetivo principal evaluar la idoneidad del candidato para el puesto y ofrecerle información relevante sobre la empresa y el puesto."
+        },
+        {
+            "question": "¿Cómo se describe la entrevista 'Directa o dirigida'?",
+            "options": [
+                "Es no estructurada y hace la pregunta 'Hábleme de usted'.",
+                "Se basa exclusivamente en resolver situaciones conflictivas fingidas en equipo.",
+                "Combina un guion inicial y se ramifica con preguntas generales extensionales.",
+                "Se basa en un guion predefinido con preguntas específicas que requieren respuestas precisas."
+            ],
+            "correctAnswer": 3,
+            "explanation": "La entrevista directa o dirigida se caracteriza por basarse en un guion predefinido con preguntas específicas que requieren respuestas precisas."
+        },
+        {
+            "question": "¿Qué entrevista no está estructurada y en ella se realizan pocas preguntas muy generales?",
+            "options": [
+                "Directa o dirigida.",
+                "Criba curricular telefónica.",
+                "Abierta o no dirigida.",
+                "Por competencias cerrada."
+            ],
+            "correctAnswer": 2,
+            "explanation": "La entrevista abierta o no dirigida no está estructurada y en ella se realizan pocas preguntas, a menudo muy generales o la instrucción ('Hábleme de usted')."
+        },
+        {
+            "question": "¿Qué característica define la 'Entrevista por competencias'?",
+            "options": [
+                "Busca ejemplos concretos de experiencias pasadas del candidato para demostrar sus habilidades en áreas clave.",
+                "Pregunta detalles extensos únicamente sobre la vida familiar del candidato.",
+                "No tiene preparación previa, todo se decide de forma instintiva.",
+                "Utiliza gamificación (juegos virtuales) como único medidor de éxito."
+            ],
+            "correctAnswer": 0,
+            "explanation": "La entrevista por competencias busca obtener ejemplos concretos de experiencias pasadas del candidato que demuestren su competencia en áreas clave."
+        },
+        {
+            "question": "¿Cuál es la última fase ('Fase V') de un proceso de selección de personal?",
+            "options": [
+                "Incorporación a la entidad.",
+                "Reclutamiento.",
+                "Criba curricular.",
+                "Evaluación de la entrevista final."
+            ],
+            "correctAnswer": 0,
+            "explanation": "La Fase V se denomina Incorporación a la entidad, que se da cuando se le hace una propuesta en firme al candidato adecuado."
+        },
+        {
+            "question": "¿Qué es la 'Mentoría o acompañamiento' en la fase de incorporación a la entidad?",
+            "options": [
+                "Asignar a un mentor con experiencia para que oriente a la nueva incorporación durante sus primeras semanas.",
+                "Establecer la bienvenida por correo electrónico por parte de Recursos Humanos.",
+                "Dar un listado de las reglas a memorizar sin contacto personal.",
+                "Pagar cursos adicionales para el nuevo trabajador fuera de la empresa."
+            ],
+            "correctAnswer": 0,
+            "explanation": "La mentoría o acompañamiento consiste en asignar a un mentor o compañero con experiencia que pueda orientar a la nueva incorporación durante sus primeras semanas."
+        },
+        {
+            "question": "¿Qué elemento extra de valoración permite establecer la empresa durante la fase V (Incorporación)?",
+            "options": [
+                "Modificación general del organigrama empresarial de la compañía.",
+                "Oferta salarial final vinculada a los méritos logrados en el pasado inmediato.",
+                "Entrevistas por competencias para futuros compañeros.",
+                "Feedback regular, metas claras y un seguimiento continuo de la adaptación del empleado."
+            ],
+            "correctAnswer": 3,
+            "explanation": "Durante esa fase se dan consejos valiosos como feedback regular, establecimiento de metas claras, y un seguimiento y apoyo continuo para una buena y cálida asimilación en la empresa."
+        }
+    ]
+}
